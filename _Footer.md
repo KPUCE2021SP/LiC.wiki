@@ -1,5 +1,3 @@
 [프로젝트 소개](https://github.com/KPUCE2021SP/LiC/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%86%8C%EA%B0%9C)
 
 [만들며 현재 프로젝트에 쓸모있는 CLI 명령어 모음](https://github.com/KPUCE2021SP/LiC/wiki/%EB%A7%8C%EB%93%A4%EB%A9%B0-%ED%98%84%EC%9E%AC-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8%EC%97%90-%EC%93%B8%EB%AA%A8%EC%9E%88%EB%8A%94-CLI--%EB%AA%85%EB%A0%B9%EC%96%B4-%EB%AA%A8%EC%9D%8C)
-
-[Test](https://github.com/KPUCE2021SP/LiC/wiki/Test-Page)
