@@ -5,3 +5,5 @@
 [크롤러 만들때 꿀팁](https://github.com/KPUCE2021SP/LiC/wiki/크롤러-만들-때-꿀팁)
 
 [selenium에 대한 더 자세한 내용이에용](https://github.com/sktkddn777/TIL/blob/main/web_scraping_with_python/selenium.md)
+
+[Scrapy를 MongoDB와 연동하는 방법](https://github.com/KPUCE2021SP/LiC/wiki/Scrapy-를-MongoDB와-연동하는-방법)
