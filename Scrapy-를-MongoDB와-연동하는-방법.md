@@ -18,15 +18,15 @@ stackspider
 
 ### How To
  - pympongo 설치
-   ```
+   ```sh
    pip install pymongo
    ```
  - 스파이더 생성
-   ```
+   ```sh
       scrapy genspider <spider name> <domain(크롤할 웹 도메인 이름)>
    ```
  - settings.py 변경
-   ```
+   ```py
       ITEM_PIPELINES = {
    'stackspider.pipelines.<pipelines.py에 정의해줄 class name>': 300,
     }
@@ -39,7 +39,7 @@ stackspider
    ```
 
  - pipelines.py 변경
-   ``` 
+   ``` py
     from pymongo import MongoClient
     from scrapy.utils.project import get_project_settings
     settings = get_project_settings() # settings.py 에 정의한 환경변수에 접근하기 위함
@@ -72,7 +72,7 @@ stackspider
    ```
 
  - items.py 변경
-   ```
+   ```py
      from scrapy import Field, Item
 
      # key : value 값을 지정하기 위해서 새로운 item을 만들어 줍니다.
@@ -83,7 +83,7 @@ stackspider
    ```
  
  - 만들어준 spider-name.py 변경
-   ```
+   ```py
       # 기타 import 문 생략
       from stackspider.items import MyItem
       import json
