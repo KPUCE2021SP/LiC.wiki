@@ -2,6 +2,9 @@
 `docker-compose` 
  - `-f <docker-compose 파일 경로>` : 특정 파일 경로에 있는 docker-compose 파일에 docker-compose 명령어를 실행 시킬 수 있다.
  - `up -d` : `up`은 컨테이너 내부에 로그를 모두 표현하는데, `-d` 플래그를 사용하여 로그를 숨기고 컨테이너를 실행 할 수 있다.
+ - docker-compose 작성 시 사용법
+    - How to run multiple commands on docker-compose service : 
+      - `command` : bash -c "python manage.py migrate && python manage.py runserver"
 
 `docker`
  - `ps` : 현재 실행되는 컨테이너 정보 보여줌. id, port 등 참고할 때 사용하자
