@@ -9,3 +9,5 @@
 [Scrapy를 MongoDB와 연동하는 방법](https://github.com/KPUCE2021SP/LiC/wiki/Scrapy-를-MongoDB와-연동하는-방법)
 
 [Docker에 관한 내용](https://github.com/sktkddn777/TIL/blob/main/docker/docker.md)
+
+[Django 기초](https://github.com/sktkddn777/TIL/blob/main/django/django.md)
