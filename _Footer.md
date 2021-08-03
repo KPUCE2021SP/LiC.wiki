@@ -11,3 +11,5 @@
 [Docker에 관한 내용](https://github.com/sktkddn777/TIL/blob/main/docker/docker.md)
 
 [Django 기초](https://github.com/sktkddn777/TIL/blob/main/django/django.md)
+
+[aws공부한 내용 + ECS중점적으로 다루자](https://github.com/sktkddn777/TIL/blob/main/aws/aws.md)
