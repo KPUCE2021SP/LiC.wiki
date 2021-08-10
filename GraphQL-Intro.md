@@ -1,4 +1,5 @@
-한글과 영어 번가라 타이핑하기 귀찮으니 영어로 정리하는 점 양해 부탁띠
+[issue]원활한 소통을 위해 한글로 부탁드립니다.
+
 # What is GraphQL?
 It's a query language and a runtime server-side application that creates an API that enables fast and flexible API call. 
 
