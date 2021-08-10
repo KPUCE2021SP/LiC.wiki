@@ -15,3 +15,5 @@
 [aws공부한 내용 + ECS중점적으로 다루자](https://github.com/sktkddn777/TIL/blob/main/aws/aws.md)
 
 [GraphQL이 뭐지?](https://github.com/KPUCE2021SP/LiC/wiki/GraphQL-Intro)
+
+[Graphene, Django, mongoengine](https://github.com/KPUCE2021SP/LiC/wiki/Django에서-Graphene과-Mongoengine-기본-틀-만들기)
