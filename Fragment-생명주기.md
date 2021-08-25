@@ -70,4 +70,6 @@ view가 제거된 후 **Fragment가 완전히 소멸되기 전에 호출**된다
 11. onDetach()
 **Fragment가 완전히 소멸되고, Activity와의 연결도 끊어질 때 실행된다.**
 
+
+
 출처 : https://asong-study-record.tistory.com/69
